@@ -1,0 +1,12 @@
+{
+  "name": "stellar-ai-detector-firefox-extension",
+  "private": true,
+  "version": "0.2.68",
+  "type": "module",
+  "description": "Stellar AI Detector MV3 Firefox sidebar extension (EN + HR).",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "icons": "python tools/make_icons.py",
+    "bump": "node tools/bump_version.mjs"
+  }
+}
